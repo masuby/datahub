@@ -233,6 +233,13 @@ const STATUS: Poster[] = [
     headline: "Not theory. Working systems.",
     sub: "Reporting platforms, automated data pipelines, multi-agency bulletins.",
   },
+  {
+    kind: "status",
+    slug: "15-one-person-knows-how",
+    eyebrow: "SINGLE POINT OF FAILURE",
+    headline: "What happens when that person is on leave?",
+    sub: "If only one person understands the spreadsheet, that is not a backup plan.",
+  },
 ];
 
 export const POSTERS: Poster[] = [...POSTS, ...STATUS];
